@@ -324,7 +324,71 @@ footer {
   text-align: left;
 }
 
+/* ── 名刺: リードの補足 ── */
+.lead-sub {
+  margin: 14px 0 0;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.preparing-note strong {
+  color: var(--accent-dark);
+}
+
+/* ── LP: 無料でできること ── */
+.free {
+  border: 2px solid var(--accent);
+}
+
+.step-list {
+  list-style: none;
+  counter-reset: step;
+  padding: 0;
+  margin: 18px 0 0;
+}
+
+.step-list li {
+  counter-increment: step;
+  position: relative;
+  padding: 14px 16px 14px 58px;
+  margin: 10px 0;
+  background: var(--soft);
+  border-radius: 14px;
+}
+
+.step-list li::before {
+  content: counter(step);
+  position: absolute;
+  left: 16px;
+  top: 14px;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  font-weight: 700;
+  text-align: center;
+  line-height: 30px;
+}
+
+.step-list strong {
+  display: block;
+  color: var(--accent-dark);
+}
+
+.step-list span {
+  font-size: 0.92rem;
+}
+
+.sp-only {
+  display: none;
+}
+
 @media (max-width: 640px) {
+  .sp-only {
+    display: inline;
+  }
+
   .page {
     width: min(94%, 640px);
     padding-top: 24px;
